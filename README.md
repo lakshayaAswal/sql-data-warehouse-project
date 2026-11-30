@@ -44,4 +44,4 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 Hi, I'm **Lakshaya Aswal**, an aspiring Data Analyst focused on transforming raw data into clean pipelines, analytical models, and actionable business insights. I work with **SQL, Python, Excel, and Power BI** to build end-to-end data and reporting projects.
 
 - **GitHub**: [github.com/lakshayaAswal](https://github.com/lakshayaAswal)
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
+- **LinkedIn**: [linkedin.com/in/lakshaya-aswal-262222232](https://www.linkedin.com/in/lakshaya-aswal-262222232/)
